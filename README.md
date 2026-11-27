@@ -1,10 +1,22 @@
-# AI---Based-Early-Detection-of-Dengue-Using-CBC-Data
-A Django-based web application for early dengue detection using patient symptoms and CBC data with machine learning support.
+# AI-Based Early Detection of Dengue Using CBC Data
 
+## 📌 Project Overview
 
-## 📌 Overview
+The **AI-Based Early Detection of Dengue Using CBC Data** is a web-based application developed using Django and Python. It helps identify the possibility of dengue infection using patient symptoms and Complete Blood Count (CBC) parameters.
 
-The Dengue Detection System is a web-based healthcare application developed using Django that helps predict dengue infection based on patient symptoms and Complete Blood Count (CBC) parameters. The system aims to support early diagnosis and improve medical decision-making.
+The system processes patient information and blood test data to generate a prediction using machine learning techniques. It provides a user-friendly interface for patient information management, symptom checking, CBC-based prediction, and accessing results.
+
+This project was developed to explore the application of machine learning in healthcare and to support early identification of possible dengue cases.
+
+---
+
+## 🎯 Objectives
+
+- To identify the possibility of dengue infection using symptoms and CBC data.
+- To apply machine learning techniques to healthcare-related data.
+- To develop a user-friendly web application for patient information management.
+- To analyse blood parameters that are relevant to dengue assessment.
+- To support early screening and medical decision-making.
 
 ---
 
@@ -12,17 +24,18 @@ The Dengue Detection System is a web-based healthcare application developed usin
 
 - User Registration and Login
 - Patient Information Management
-- Dengue Prediction
-- CBC Data Analysis
-- Symptom-Based Detection
-- Doctor Dashboard
-- Admin Dashboard
-- Secure Database Management
-- Machine Learning Dataset Integration
+- Symptom-Based Checking
+- CBC-Based Dengue Prediction
+- Machine Learning Model Integration
+- Patient Data Processing and Analysis
+- Doctor/User Dashboard
+- Admin Management
+- Database Integration
+- Prediction Result Display
 
 ---
 
-## 🛠 Technologies Used
+## 🛠️ Technologies Used
 
 ### Frontend
 - HTML5
@@ -31,20 +44,100 @@ The Dengue Detection System is a web-based healthcare application developed usin
 
 ### Backend
 - Python
-- Django
+- Django Framework
 
 ### Database
 - SQLite
 
-### Machine Learning
+### Machine Learning & Data Processing
+- Pandas
+- NumPy
+- Scikit-learn
 - CSV Dataset
-- Data Processing using Python
 
 ---
 
-## 📂 Project Structure
+## 🧠 Machine Learning
 
-```
+The project uses patient-related data and CBC parameters to analyse patterns associated with dengue prediction.
+
+The dataset contains approximately **320 records and 14 hematological attributes**.
+
+The machine learning process includes:
+
+- Dataset collection
+- Data preprocessing
+- Feature selection
+- Model training
+- Model evaluation
+- Prediction generation
+
+Machine learning algorithms explored in the project include Logistic Regression, Random Forest, and Support Vector Machine (SVM), depending on the implemented model files.
+
+The trained model is used by the application to generate predictions based on the patient data provided.
+
+---
+
+## 🩸 CBC Parameters
+
+The system works with hematological parameters such as:
+
+- White Blood Cell (WBC) Count
+- Red Blood Cell (RBC) Count
+- Hemoglobin
+- Hematocrit
+- Platelet Count
+- Mean Corpuscular Volume (MCV)
+- Mean Corpuscular Hemoglobin (MCH)
+- Mean Corpuscular Hemoglobin Concentration (MCHC)
+- Red Cell Distribution Width (RDW)
+
+These parameters are used as input features for the prediction process.
+
+---
+
+## 📂 Project Modules
+
+### 1. User Module
+- User registration and login
+- Enter patient information
+- Provide symptoms
+- Submit CBC values
+- View prediction results
+
+### 2. Doctor Module
+- Access patient-related information
+- Review submitted data
+- View prediction details
+
+### 3. Prediction Module
+- Process patient input
+- Analyse symptoms and CBC parameters
+- Apply the trained machine learning model
+- Generate dengue prediction results
+
+### 4. Admin Module
+- Manage application information
+- Monitor users and system activities
+- Access administrative functions
+
+---
+
+## 🏗️ Project Architecture
+
+The application follows a web-based architecture:
+
+1. **Frontend:** Collects patient information, symptoms, and CBC values.
+2. **Backend:** Django handles requests and application logic.
+3. **Database:** SQLite stores application and patient-related information.
+4. **Machine Learning:** Processes the input data and generates predictions.
+5. **Result:** The prediction is displayed through the web application.
+
+---
+
+## 📁 Project Structure
+
+```text
 Dengue_Detection/
 │
 ├── manage.py
@@ -56,95 +149,98 @@ Dengue_Detection/
 ├── doctors/
 ├── patients/
 ├── prediction/
-└── datasets/
+├── datasets/
+│
+└── requirements.txt
 ```
+
+*Note: The folder structure may vary depending on the project version.*
 
 ---
 
-## 🚀 Installation
+## ⚙️ Installation and Setup
 
-### Clone the Repository
+### Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/YourUsername/Dengue-Detection-System.git
 ```
 
-### Navigate to the Project
+### Step 2: Navigate to the Project Directory
 
 ```bash
 cd Dengue-Detection-System
 ```
 
-### Install Dependencies
+### Step 3: Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Run Migrations
+### Step 4: Apply Database Migrations
 
 ```bash
 python manage.py migrate
 ```
 
-### Start the Server
+### Step 5: Start the Django Server
 
 ```bash
 python manage.py runserver
 ```
 
-Open your browser:
+### Step 6: Open the Application
 
-```
+Open the following URL in your browser:
+
+```text
 http://127.0.0.1:8000/
 ```
 
 ---
 
-## 📊 Modules
-
-- User Authentication
-- Patient Management
-- Doctor Management
-- Dengue Prediction
-- CBC Analysis
-- Admin Panel
-
----
-
-## 🎯 Objectives
-
-- Detect dengue at an early stage.
-- Reduce manual diagnosis effort.
-- Improve healthcare efficiency.
-- Store patient records securely.
-- Assist doctors with prediction results.
-
----
-
 ## 📸 Screenshots
 
-Add screenshots of:
+Screenshots of the application:
 
 - Login Page
 - Registration Page
 - Home Page
-- Prediction Page
-- Result Page
+- Patient Information Page
+- Symptom Checker
+- CBC Prediction Page
+- Prediction Result Page
+- Doctor Dashboard
 - Admin Dashboard
 
 ---
 
 ## 🔮 Future Enhancements
 
-- Deep Learning Model
-- Real-Time Hospital Integration
-- Cloud Deployment
-- Email Notifications
-- Mobile Application
+- Improve prediction accuracy using additional datasets.
+- Explore advanced machine learning and deep learning techniques.
+- Deploy the application to a cloud platform.
+- Integrate email notifications.
+- Develop a mobile application.
+- Integrate with hospital management systems.
 
 ---
 
+## ⚠️ Disclaimer
 
+This project is developed for academic and educational purposes. The prediction results are not a substitute for professional medical diagnosis, laboratory testing, or consultation with qualified healthcare professionals.
 
-If you found this project useful, please consider giving it a ⭐ on GitHub.
+---
+
+## 👩‍💻 Developed As
+
+Final-Year Academic Project
+
+**Project Title:** AI-Based Early Detection of Dengue Using CBC Data
+
+**Domain:** Healthcare | Machine Learning | Web Development
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository.
