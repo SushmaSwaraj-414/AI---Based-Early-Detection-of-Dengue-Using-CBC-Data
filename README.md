@@ -204,15 +204,33 @@ http://127.0.0.1:8000/
 
 Screenshots of the application:
 
+Screenshots/front.jpeg
+
 - Login Page
+  Screenshots/LoginPage.jpeg
+  
 - Registration Page
+  Screenshots/RegisterPage.jpeg
+  
 - Home Page
-- Patient Information Page
+  Screenshots/Home.jpeg
+
 - Symptom Checker
+  Screenshots/symtom.jpeg
+  Screenshots/symtomOutput.jpeg
+  
 - CBC Prediction Page
+  Screenshots/cbc.jpeg
+  Screenshots/cbcoutput.jpeg
+  
 - Prediction Result Page
-- Doctor Dashboard
+- Screenshots/prediction.jpeg
+
 - Admin Dashboard
+- Screenshots/Home.jpeg
+
+- Report Page
+  Screenshots/Report.jpeg
 
 ---
 
